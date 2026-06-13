@@ -12,7 +12,7 @@
   "author": "",
   "license": "BSD-3-Clause",
   "dependencies": {
-    "esbuild": "^0.21.1"
+    "esbuild": "^0.28.1"
   },
   "devDependencies": {
     "jquery": "^3.7.1"
